@@ -1,0 +1,16 @@
+{
+  "devDependencies": {
+    "jest": "^30.4.2"
+  },
+  "name": "test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "vowelCount.test.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
